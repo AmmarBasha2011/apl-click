@@ -1,0 +1,20 @@
+{
+  "name": "click",
+  "package": "click",
+  "version": "1.0.0",
+  "title": "مكتبة click — بناء واجهات سطر الأوامر للغة APL",
+  "description": "بناء واجهات سطر الأوامر. كلمات عربية للغة APL تلف حزمة click.",
+  "entry": "click_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "click"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "click"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-click"
+}
