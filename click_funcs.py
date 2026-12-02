@@ -274,7 +274,6 @@ CLICK_FUNCS = {
 }
 
 CLICK_CONSTS = {
-    "كليك_تيرموي_WIN": "click.termui.WIN",
     "كليك_كور_باراميتير_ساورك_افتراضي": "click.core.ParameterSource.DEFAULT",
     "كليك_كور_باراميتير_ساورك_افتراضي_MAP": "click.core.ParameterSource.DEFAULT_MAP",
     "كليك_كور_باراميتير_ساورك_برومبت": "click.core.ParameterSource.PROMPT",
