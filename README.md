@@ -24,7 +24,7 @@ pip install click
 
 ## الكلمات اللي بتضيفها
 
-**269 عنصراً عربياً** (الدوال: 262، الثوابت: 7).
+**268 عنصراً عربياً** (الدوال: 262، الثوابت: 6).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -290,7 +290,6 @@ pip install click
 | `كليك_يكسيبتيونس_وساج_خطأ` | `click.exceptions.UsageError` | دالة |
 | `كليك_يكسيبتيونس_وساج_خطأ_شو` | `click.exceptions.UsageError.show` | دالة |
 | `كليك_يكسيبتيونس_يكسيت` | `click.exceptions.Exit` | دالة |
-| `كليك_تيرموي_WIN` | `click.termui.WIN` | ثابت |
 | `كليك_كور_باراميتير_ساورك_افتراضي` | `click.core.ParameterSource.DEFAULT` | ثابت |
 | `كليك_كور_باراميتير_ساورك_افتراضي_MAP` | `click.core.ParameterSource.DEFAULT_MAP` | ثابت |
 | `كليك_كور_باراميتير_ساورك_برومبت` | `click.core.ParameterSource.PROMPT` | ثابت |
